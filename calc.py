@@ -10,8 +10,11 @@ def subtract(a, b):
 
 def multiply(a, b):
     # TODO: не реализовано
-    return None
+    return  a * b
 
+import math
+def sqrt(x):
+    return math.sqrt(x)
 
 if __name__ == "__main__":
     print("Простой калькулятор запущен.")
